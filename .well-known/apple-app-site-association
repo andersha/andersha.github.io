@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["HM9572KML7.no.nmjanitsjar.bandpositions"],
+        "components": [
+          { "/": "/band_positions/", "comment": "Band Positions shared links (?type=...&view=...)" },
+          { "/": "/band_positions" }
+        ]
+      }
+    ]
+  }
+}
